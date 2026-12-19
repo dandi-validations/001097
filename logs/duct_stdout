@@ -1,0 +1,147 @@
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 001097 from its S3 manifest ===
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m541/sub-m541_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m542/sub-m542_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m438_ses-OVX_3d_mating_d1_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m438_ses-OVX_3d_mating_d2_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-543_ses-WT_3d_mating_d2_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-543_ses-WT_3d_mating_d3_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-543_ses-WT_3d_mating_d1_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m438_ses-OVX_3d_mating_d3_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m438_ses-WT_3d_mating_d2_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m438_ses-WT_3d_mating_d1_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m438_ses-WT_3d_mating_d3_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m438_ses-wt_proestrus_receptive_mating_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m438_ses-ovx_primed_receptive_mating_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m540_ses-wt_proestrus_receptive_mating_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m449_ses-ovx_primed_receptive_mating_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m541_ses-OVX_3d_mating_d2_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m541_ses-OVX_3d_mating_d3_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m541_ses-WT_3d_mating_d1_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m541_ses-WT_3d_mating_d2_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m541_ses-OVX_3d_mating_d1_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m541_ses-WT_3d_mating_d3_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m541_ses-ovx_primed_receptive_mating_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m541_ses-wt_proestrus_receptive_mating_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m542_ses-WT_3d_mating_d1_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m542_ses-WT_3d_mating_d2_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m542_ses-wt_proestrus_receptive_mating_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m543_ses-wt_proestrus_receptive_mating_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m546_ses-wt_proestrus_receptive_mating_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m551_ses-OVX_3d_mating_d1_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m542_ses-WT_3d_mating_d3_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m551_ses-OVX_3d_mating_d2_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m551_ses-OVX_3d_mating_d3_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m551_ses-WT_3d_mating_d1_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m551_ses-WT_3d_mating_d2_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m551_ses-WT_3d_mating_d3_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m551_ses-ovx_primed_receptive_mating_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m551_ses-wt_proestrus_receptive_mating_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m553_ses-wt_proestrus_receptive_mating_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m610_ses-WT_3d_mating_d1_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m610_ses-WT_3d_mating_d2_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m610_ses-WT_3d_mating_d3_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m764_ses-WT_3d_mating_d3_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m774_ses-ovx_primed_receptive_mating_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m764_ses-wireless_opto_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m774_ses-wireless_opto_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m775_ses-ovx_primed_receptive_mating_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m775_ses-wireless_opto_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m776_ses-wireless_opto_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m858_ses-ovx_primed_receptive_mating_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m857_ses-wt_proestrus_receptive_mating_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m776_ses-ovx_primed_receptive_mating_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m858_ses-wt_proestrus_receptive_mating_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m859_ses-ovx_primed_receptive_mating_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m859_ses-wt_proestrus_receptive_mating_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m858_ses-wireless_opto_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m918_ses-WT_7d_mating_d1_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m918_ses-WT_7d_mating_d3_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m864_ses-wt_proestrus_receptive_mating_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m918_ses-WT_7d_mating_d5_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m918_ses-WT_7d_mating_d6_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m918_ses-wireless_opto_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m928_ses-WT_7d_mating_d3_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m928_ses-WT_7d_mating_d5_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m928_ses-WT_7d_mating_d1_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m928_ses-WT_7d_mating_d2_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m928_ses-WT_7d_mating_d4_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m929_ses-WT_7d_mating_d2_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m929_ses-WT_7d_mating_d3_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m928_ses-wt_proestrus_receptive_mating_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m928_ses-WT_7d_mating_d7_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m929_ses-WT_7d_mating_d5_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m929_ses-WT_7d_mating_d6_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m929_ses-WT_7d_mating_d4_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m929_ses-WT_7d_mating_d7_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m930_ses-WT_7d_mating_d1_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m930_ses-WT_7d_mating_d2_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m930_ses-WT_7d_mating_d4_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m930_ses-WT_7d_mating_d3_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m930_ses-WT_7d_mating_d5_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m930_ses-WT_7d_mating_d7_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m930_ses-wt_proestrus_receptive_mating_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m931_ses-WT_7d_mating_d1_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m931_ses-WT_7d_mating_d5_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m931_ses-WT_7d_mating_d6_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m931_ses-wireless_opto_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m932_ses-wireless_opto_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m940_ses-WT_7d_mating_d1_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m940_ses-WT_7d_mating_d3_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m940_ses-WT_7d_mating_d4_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m940_ses-WT_7d_mating_d5_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m940_ses-WT_7d_mating_d6_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m940_ses-WT_7d_mating_d7_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m940_ses-wt_proestrus_receptive_mating_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m764_ses-WT_3d_mating_d1_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m764_ses-ovx_primed_receptive_mating_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m764_ses-WT_3d_mating_d2_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m918_ses-WT_7d_mating_d2_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m918_ses-WT_7d_mating_d4_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m918_ses-WT_7d_mating_d7_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m928_ses-WT_7d_mating_d6_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m929_ses-WT_7d_mating_d1_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m930_ses-WT_7d_mating_d6_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m931_ses-WT_7d_mating_d2_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m931_ses-WT_7d_mating_d3_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m931_ses-WT_7d_mating_d4_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m931_ses-WT_7d_mating_d7_ecephys+behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001097/sub-m940_ses-WT_7d_mating_d2_ecephys+behavior.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 107)
+Registered 107 of 107 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 001097 (--missing-file-content=stream, -J 8) ===
+dandi validate exited with 1
+=== Summarizing results ===
+=== Writing results ===
+run(ok): /home/runner/work/001097/001097/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation.jsonl.gz (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/001097/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 4)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
