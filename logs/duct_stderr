@@ -1,0 +1,140 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-26 13:46:16,939 [    INFO] Validating 107 files
+2026-12-26 13:46:25,647 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:46:26,104 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:46:26,496 [    INFO] [1/107] sub-m918_ses-WT_7d_mating_d4_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:26,822 [    INFO] [2/107] sub-m940_ses-WT_7d_mating_d5_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:27,459 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:46:27,513 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:46:27,628 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:46:27,689 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:46:28,033 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:46:28,048 [    INFO] [3/107] sub-m540_ses-wt_proestrus_receptive_mating_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:28,289 [    INFO] [4/107] sub-m774_ses-ovx_primed_receptive_mating_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:28,311 [    INFO] [5/107] sub-m553_ses-wt_proestrus_receptive_mating_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:28,323 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:46:28,397 [    INFO] [6/107] sub-m543_ses-wt_proestrus_receptive_mating_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:28,488 [    INFO] [7/107] sub-m610_ses-WT_3d_mating_d3_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:28,807 [    INFO] [8/107] sub-m438_ses-ovx_primed_receptive_mating_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:29,113 [    INFO] [9/107] sub-m928_ses-WT_7d_mating_d5_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:29,145 [    INFO] [10/107] sub-m542_ses-WT_3d_mating_d1_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:30,381 [    INFO] [11/107] sub-m542_ses-WT_3d_mating_d3_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:30,594 [    INFO] [12/107] sub-m541_ses-WT_3d_mating_d2_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:30,933 [    INFO] [13/107] sub-m551_ses-wt_proestrus_receptive_mating_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:31,047 [    INFO] [14/107] sub-m541_ses-OVX_3d_mating_d3_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:31,166 [    INFO] [15/107] sub-m928_ses-WT_7d_mating_d4_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:31,300 [    INFO] [16/107] sub-m929_ses-WT_7d_mating_d2_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:31,602 [    INFO] [17/107] sub-m940_ses-wt_proestrus_receptive_mating_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:31,609 [    INFO] [18/107] sub-m857_ses-wt_proestrus_receptive_mating_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:32,832 [    INFO] [19/107] sub-m931_ses-wireless_opto_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:32,871 [    INFO] [20/107] sub-m859_ses-wt_proestrus_receptive_mating_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:33,324 [    INFO] [21/107] sub-m541_ses-OVX_3d_mating_d1_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:33,397 [    INFO] [22/107] sub-m940_ses-WT_7d_mating_d6_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:33,589 [    INFO] [23/107] sub-m774_ses-wireless_opto_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:33,597 [    INFO] [24/107] sub-m930_ses-wt_proestrus_receptive_mating_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:33,877 [    INFO] [25/107] sub-m438_ses-OVX_3d_mating_d2_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:34,097 [    INFO] [26/107] sub-m776_ses-wireless_opto_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:35,230 [    INFO] [27/107] sub-m438_ses-WT_3d_mating_d1_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:35,239 [    INFO] [28/107] sub-m918_ses-WT_7d_mating_d5_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:35,446 [    INFO] [29/107] sub-m918_ses-wireless_opto_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:35,723 [    INFO] [30/107] sub-m551_ses-OVX_3d_mating_d1_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:35,806 [    INFO] [31/107] sub-m929_ses-WT_7d_mating_d5_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:35,988 [    INFO] [32/107] sub-m858_ses-wt_proestrus_receptive_mating_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:36,112 [    INFO] [33/107] sub-m438_ses-WT_3d_mating_d3_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:36,379 [    INFO] [34/107] sub-m764_ses-WT_3d_mating_d1_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:37,592 [    INFO] [35/107] sub-m864_ses-wt_proestrus_receptive_mating_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:37,747 [    INFO] [36/107] sub-m929_ses-WT_7d_mating_d4_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:37,961 [    INFO] [37/107] sub-m940_ses-WT_7d_mating_d4_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:38,124 [    INFO] [38/107] sub-m775_ses-wireless_opto_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:38,128 [    INFO] [39/107] sub-m918_ses-WT_7d_mating_d1_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:38,382 [    INFO] [40/107] sub-m541_ses-OVX_3d_mating_d2_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:38,600 [    INFO] [41/107] sub-m542_ses-WT_3d_mating_d2_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:38,665 [    INFO] [42/107] sub-m928_ses-WT_7d_mating_d1_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:39,867 [    INFO] [43/107] sub-m930_ses-WT_7d_mating_d4_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:40,170 [    INFO] [44/107] sub-m764_ses-wireless_opto_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:40,273 [    INFO] [45/107] sub-543_ses-WT_3d_mating_d2_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:40,473 [    INFO] [46/107] sub-m928_ses-WT_7d_mating_d2_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:40,556 [    INFO] [47/107] sub-m931_ses-WT_7d_mating_d7_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:40,655 [    INFO] [48/107] sub-m776_ses-ovx_primed_receptive_mating_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:40,962 [    INFO] [49/107] sub-m610_ses-WT_3d_mating_d1_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:41,056 [    INFO] [50/107] sub-m610_ses-WT_3d_mating_d2_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:42,108 [    INFO] [51/107] sub-m931_ses-WT_7d_mating_d2_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:42,431 [    INFO] [52/107] sub-m931_ses-WT_7d_mating_d5_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:42,689 [    INFO] [53/107] sub-m858_ses-ovx_primed_receptive_mating_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:42,850 [    INFO] [54/107] sub-m438_ses-wt_proestrus_receptive_mating_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:42,993 [    INFO] [55/107] sub-m551_ses-WT_3d_mating_d1_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:43,243 [    INFO] [56/107] sub-m940_ses-WT_7d_mating_d3_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:43,313 [    INFO] [57/107] sub-543_ses-WT_3d_mating_d3_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:43,560 [    INFO] [58/107] sub-m929_ses-WT_7d_mating_d6_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:44,563 [    INFO] [59/107] sub-m859_ses-ovx_primed_receptive_mating_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:44,861 [    INFO] [60/107] sub-m918_ses-WT_7d_mating_d6_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:45,053 [    INFO] [61/107] sub-m541_ses-WT_3d_mating_d1_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:45,255 [    INFO] [62/107] sub-m930_ses-WT_7d_mating_d5_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:45,286 [    INFO] [63/107] sub-m541_ses-wt_proestrus_receptive_mating_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:45,659 [    INFO] [64/107] sub-m930_ses-WT_7d_mating_d2_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:45,835 [    INFO] [65/107] sub-m546_ses-wt_proestrus_receptive_mating_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:46,103 [    INFO] [66/107] sub-m551_ses-OVX_3d_mating_d3_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:46,936 [    INFO] [67/107] sub-m928_ses-WT_7d_mating_d7_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:47,305 [    INFO] [68/107] sub-m929_ses-WT_7d_mating_d7_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:47,338 [    INFO] [69/107] sub-m931_ses-WT_7d_mating_d1_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:47,512 [    INFO] [70/107] sub-m918_ses-WT_7d_mating_d2_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:47,690 [    INFO] [71/107] sub-m551_ses-WT_3d_mating_d3_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:47,940 [    INFO] [72/107] sub-m918_ses-WT_7d_mating_d7_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:48,000 [    INFO] [73/107] sub-m931_ses-WT_7d_mating_d4_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:48,324 [    INFO] [74/107] sub-m764_ses-ovx_primed_receptive_mating_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:49,317 [    INFO] [75/107] sub-543_ses-WT_3d_mating_d1_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:49,818 [    INFO] [76/107] sub-m541_ses-ovx_primed_receptive_mating_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:49,846 [    INFO] [77/107] sub-m449_ses-ovx_primed_receptive_mating_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:50,125 [    INFO] [78/107] sub-m930_ses-WT_7d_mating_d7_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:50,424 [    INFO] [79/107] sub-m930_ses-WT_7d_mating_d3_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:50,479 [    INFO] [80/107] sub-m438_ses-OVX_3d_mating_d3_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:50,623 [    INFO] [81/107] sub-m551_ses-OVX_3d_mating_d2_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:50,642 [    INFO] [82/107] sub-m929_ses-WT_7d_mating_d3_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:52,076 [    INFO] [83/107] sub-m928_ses-wt_proestrus_receptive_mating_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:52,540 [    INFO] [84/107] sub-m931_ses-WT_7d_mating_d3_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:52,551 [    INFO] [85/107] sub-m764_ses-WT_3d_mating_d3_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:52,713 [    INFO] [86/107] sub-m551_ses-WT_3d_mating_d2_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:53,056 [    INFO] [87/107] sub-m858_ses-wireless_opto_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:53,136 [    INFO] [88/107] sub-m940_ses-WT_7d_mating_d2_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:53,447 [    INFO] [89/107] sub-m940_ses-WT_7d_mating_d1_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:53,710 [    INFO] [90/107] sub-m918_ses-WT_7d_mating_d3_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:54,490 [    INFO] [91/107] sub-m928_ses-WT_7d_mating_d3_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:54,846 [    INFO] [92/107] sub-m775_ses-ovx_primed_receptive_mating_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:54,987 [    INFO] [93/107] sub-m438_ses-WT_3d_mating_d2_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:55,316 [    INFO] [94/107] sub-m542_ses-wt_proestrus_receptive_mating_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:55,505 [    INFO] [95/107] sub-m929_ses-WT_7d_mating_d1_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:55,796 [    INFO] [96/107] sub-m928_ses-WT_7d_mating_d6_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:55,829 [    INFO] [97/107] sub-m930_ses-WT_7d_mating_d1_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:56,287 [    INFO] [98/107] sub-m541_ses-WT_3d_mating_d3_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:56,886 [    INFO] [99/107] sub-m940_ses-WT_7d_mating_d7_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:57,050 [    INFO] [100/107] sub-m930_ses-WT_7d_mating_d6_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:57,275 [    INFO] [101/107] sub-m932_ses-wireless_opto_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:57,510 [    INFO] [102/107] sub-m551_ses-ovx_primed_receptive_mating_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:57,766 [    INFO] [103/107] sub-m931_ses-WT_7d_mating_d6_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:57,843 [    INFO] [104/107] sub-m764_ses-WT_3d_mating_d2_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:57,997 [    INFO] [105/107] sub-m438_ses-OVX_3d_mating_d1_ecephys+behavior.nwb: 3 issues
+2026-12-26 13:46:58,116 [    INFO] [106/107] sub-m542/sub-m542_behavior.nwb: OK
+2026-12-26 13:46:58,565 [    INFO] [107/107] sub-m541/sub-m541_behavior.nwb: OK
+2026-12-26 13:46:59,820 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 422
+By severity:
+  ERROR: 210
+  WARNING: 105
+  INFO: 107
+By validator:
+  dandi: 317
+  nwbinspector: 105
+By standard:
+  DANDI-LAYOUT: 317
+  N/A: 105
+2026-12-26 13:46:59,821 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.26-13.46.14Z-3798.log
+2026-12-26 13:47:00,530 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.26-13.47.00Z-28240.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
